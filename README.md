@@ -11,7 +11,7 @@ Sitio web oficial de Pawnder — La app social para mascotas.
 ## Stack
 
 - HTML estático
-- Tailwind CSS (via CDN)
+- CSS propio en `styles.css` (sin frameworks ni scripts externos)
 - Deploy: Vercel
 - Dominio: pawnder.pet
 

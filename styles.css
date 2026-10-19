@@ -34,7 +34,7 @@ img{max-width:100%;display:block}
 a{color:var(--cielo);text-decoration:none;-webkit-tap-highlight-color:transparent;transition:opacity .2s ease-out}
 @media(hover:hover){a:hover{text-decoration:underline}}
 /* Respuesta instantánea al presionar (no al soltar) */
-a:not(.btn):active{opacity:.55;transition:none}
+a:not(.btn):not(.store-badge):active{opacity:.55;transition:none}
 
 h1,h2,h3,h4{color:var(--navy);font-weight:700;letter-spacing:-.02em;line-height:1.15}
 h1{font-size:clamp(2.125rem,5vw,3.25rem)}
@@ -220,7 +220,6 @@ h3{font-size:1.25rem;letter-spacing:0}
 }
 .download p.sub{max-width:520px;margin:16px auto 32px;font-size:1.0625rem}
 .download .ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
-.download .note{margin-top:20px;font-size:.875rem}
 
 /* ---------- Footer (Navy) ---------- */
 .site-footer{background:var(--navy);color:#aebad1;padding:56px 0 34px}
@@ -332,7 +331,7 @@ details.faq .answer p{margin-bottom:8px}
 .store-badge img{height:54px;width:auto}
 /* El PNG oficial de Google trae ~8px de margen transparente arriba y abajo:
    se compensa para que la parte visible mida lo mismo que la de Apple (54px). */
-.store-badge img[src*="google-play"]{height:70px;margin:-8px 0}
+.store-badge img.badge-gp{height:70px;margin:-8px 0}
 .store-badge:active{transform:scale(.97);transition-duration:60ms}
 .store-badge:focus-visible{outline:2px solid var(--cielo);outline-offset:3px}
 @media (prefers-reduced-motion: reduce){.store-badge{transition-duration:.01ms}}
