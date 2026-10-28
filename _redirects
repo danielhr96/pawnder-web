@@ -1,0 +1,4 @@
+# Redirecciones (equivalente a "redirects" de vercel.json)
+/support /soporte 301
+/privacidad /privacy 301
+/terminos /eula 301
